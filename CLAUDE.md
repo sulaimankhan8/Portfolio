@@ -18,6 +18,7 @@ Personal portfolio for Sulaiman Khan (backend engineer), themed on the web novel
 - `npm test` — Playwright smoke + axe accessibility tests (both themes), desktop and Pixel 7 (needs `npx playwright install chromium` once; builds must exist: runs `npm run start` on :3100)
 - `npm run lhci` — Lighthouse CI on `/` and `/gu/myriad-voices`
 - CI: `.github/workflows/ci.yml` runs all of the above on push/PR
+- `python scripts/build-resume.py` — rebuilds the 2-page `public/resume_sulaiman.pdf` (fpdf2 + Calibri). The 4-page `public/cv_sulaiman.pdf` is a PDF export of the "Full (4 pages)" tab of the "Sulaiman Khan — Resume" Claude doc; keep both in step
 
 ## Where things live
 

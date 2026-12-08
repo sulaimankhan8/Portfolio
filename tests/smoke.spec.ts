@@ -20,15 +20,15 @@ test.describe("home", () => {
     await page.goto("/");
     const section = page.locator("#lesser");
     const cards = section.getByRole("listitem");
-    await expect(cards).toHaveCount(6);
+    await expect(cards).toHaveCount(5);
 
     const theft = section.getByRole("button", { name: /Theft/ });
     await theft.click();
     await expect(theft).toHaveAttribute("aria-pressed", "true");
-    await expect(cards).toHaveCount(2);
+    await expect(cards).toHaveCount(1);
 
     await section.getByRole("button", { name: /All/ }).click();
-    await expect(cards).toHaveCount(6);
+    await expect(cards).toHaveCount(5);
   });
 
   test("contact: validates, opens the mail app, copies the address", async ({ page, context, browserName }) => {
@@ -83,7 +83,7 @@ test("path switch changes the theme and remembers it", async ({ page }) => {
 });
 
 test.describe("dossiers", () => {
-  for (const slug of ["myriad-voices", "numeral-insight", "blood-seal"]) {
+  for (const slug of ["myriad-voices", "numeral-insight", "bookworm", "blood-seal"]) {
     test(`${slug} renders with gallery and next link`, async ({ page }) => {
       await page.goto(`/gu/${slug}`);
       await expect(page.getByRole("heading", { level: 1 })).toBeVisible();
@@ -111,7 +111,7 @@ test("share images are generated", async ({ request }) => {
 });
 
 test.describe("no sideways scroll", () => {
-  for (const path of ["/", "/gu/myriad-voices", "/gu/numeral-insight", "/gu/blood-seal"]) {
+  for (const path of ["/", "/gu/myriad-voices", "/gu/numeral-insight", "/gu/bookworm", "/gu/blood-seal"]) {
     test(`${path} fits the viewport width`, async ({ page }) => {
       await page.goto(path);
       const [scroll, client] = await page.evaluate(() => [document.documentElement.scrollWidth, document.documentElement.clientWidth]);

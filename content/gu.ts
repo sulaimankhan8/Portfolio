@@ -21,7 +21,7 @@ export const GU: Gu[] = [
     diet: "WebSocket events, WebRTC tracks, Bluetooth LE packets",
     stack: "Socket.IO · Redis Streams · BullMQ · Mediasoup SFU · Postgres · BLE mesh · Capacitor · Wails",
     dossier: {
-      index: "Dossier 01 / 03 · Vital Gu",
+      index: "Dossier 01 / 04 · Vital Gu",
       statusLabel: "Alive · web demo + Android APK",
       problem: "Built to learn how large chat platforms stay fast when everyone talks at once.",
       abilityLong:
@@ -122,7 +122,7 @@ export const GU: Gu[] = [
       "Founded Aug 2024; 5,000+ monthly users at its peak. Rebuilt in Oct 2026: 34 solvers, a handwriting whiteboard that reads your maths, notes, and daily tasks.",
     diet: "equations, matrices, handwritten ink, practice attempts",
     dossier: {
-      index: "Dossier 02 / 03",
+      index: "Dossier 02 / 04",
       statusLabel: "Alive · v2 rebuilt Oct 2026",
       problem: "Numerical methods are taught as walls of formulas. Netz makes you solve them with your hands.",
       abilityLong:
@@ -179,6 +179,100 @@ export const GU: Gu[] = [
         withColor: "var(--color-r1)",
         effect: "The small extension’s solver became the core of a platform thousands used each month.",
       },
+      next: "bookworm",
+    },
+  },
+  {
+    slug: "bookworm",
+    name: "Bookworm Gu",
+    plain: "InkShelfs — offline web-novel & manga reader for Windows and Android",
+    rank: 4,
+    path: "theft",
+    status: "alive",
+    glyph: "偷",
+    emblem: { src: "/gu/bookworm.webp", alt: "Green-copper worm in spectacles burrowing out of a stack of books", width: 456, height: 520 },
+    liveUrl: "https://inkshelfs.vercel.app/",
+    repoUrl: "https://github.com/sulaimankhan8/novelarchiver",
+    ability:
+      "Free Windows and Android app that saves web novels and manga for offline reading. 1,000+ downloads, 29 supported sites, one Go core for both apps.",
+    diet: "chapter pages, manga pages, patience",
+    stack: "Go · Wails · gomobile · Android · WebView2 · EPUB · CBZ",
+    dossier: {
+      index: "Dossier 03 / 04",
+      statusLabel: "Alive · 1,000+ downloads",
+      problem: "Web-novel sites are built to be read online, one ad and one page load at a time. That’s miserable in a tunnel.",
+      abilityLong:
+        "Paste a novel, manga or chapter link, or search by title. InkShelfs shows what you’ll get, then saves the chapters to a library on your PC or phone, with a quiet reader that works with no signal.",
+      bullets: [
+        "One Go core runs the Windows app (Wails, WebView2) and the Android app (gomobile), so both behave the same.",
+        "17 novel sites and 12 manga sites through per-site parser profiles in JSON — a broken site is fixed without a rebuild — plus a generic reader-mode fallback.",
+        "An allow-list sanitizer keeps bold, tables, images and in-story [System] boxes, and strips ads, scripts and watermark lines.",
+        "Download queue with pause and resume, background downloads, and “Get new chapters” that fetches only what came out since last time.",
+        "Polite fetching: at most 3 requests at a time per site, with retries and back-off. Human checks are shown to you, never bypassed.",
+        "Offline reader with light, sepia and dark themes; EPUB export for novels, CBZ for manga, and a one-file library backup.",
+      ],
+      stats: [
+        { value: "1,000+", lore: "Disciples gathered", plain: "Downloads of the Windows and Android apps" },
+        { value: "29", lore: "Libraries raided", plain: "Supported sites: 17 novel, 12 manga" },
+        { value: "2", lore: "Bodies, one core", plain: "Windows and Android apps from one Go codebase" },
+        { value: "3", lore: "Polite hunger", plain: "Max concurrent requests per site, with back-off" },
+      ],
+      feeding: {
+        eats: "Novel and chapter links, manga pages, posters and descriptions",
+        upkeep: "Site profiles in sites.json, re-checked as sites change their layouts",
+        starved: "If a site asks “are you human?”, the app shows the check and waits for you to tick it",
+      },
+      recipe: [
+        { role: MAIN, name: "Go", why: "The engine: fetching, parsing, sanitizing, library and exports" },
+        { role: MAIN, name: "Wails v2 + WebView2", why: "The Windows desktop app" },
+        { role: MAIN, name: "gomobile + Android (Java)", why: "The same core inside the Android app" },
+        { role: AUX, name: "sites.json · EPUB · CBZ", why: "Per-site parser profiles, e-book and comic exports" },
+      ],
+      record: [
+        {
+          kind: "born",
+          title: "Bookworm",
+          desc: "Jan 2026: a scraper that pulled whole web novels into a reading archive. Repo name: scrapingNovelsCauseUnemployed.",
+        },
+        {
+          kind: "refine",
+          title: "NovelArchiver",
+          desc: "A Go + Wails desktop app: site profiles, a sanitizer that keeps formatting, an offline reader and EPUB export.",
+        },
+        {
+          kind: "refine",
+          title: "On Android",
+          desc: "The same Go core through gomobile, with background downloads and a Wi-Fi-only option.",
+        },
+        {
+          kind: "refine",
+          title: "InkShelfs",
+          desc: "Renamed; manga, manhwa and manhua from 12 sites, CBZ export, search by title and library backup.",
+        },
+        { kind: "fed", title: "1,000+ downloads", desc: "Free and open source, downloaded more than a thousand times." },
+        {
+          kind: "next",
+          title: "Listen mode",
+          desc: "A new design and read-aloud with downloadable voices, now in the 3.3 testing builds.",
+        },
+      ],
+      shots: [
+        { src: "/shots/inkshelfs/library.webp", caption: "Library", width: 1600, height: 1000 },
+        { src: "/shots/inkshelfs/reader.webp", caption: "Novel", width: 1600, height: 1000 },
+        { src: "/shots/inkshelfs/manga.webp", caption: "Manhwa series", width: 1600, height: 1000 },
+        { src: "/shots/inkshelfs/manga-reader.webp", caption: "Manga reader", width: 1600, height: 1000 },
+        { src: "/shots/inkshelfs/phone-lookup.webp", caption: "Android: paste a link", width: 412, height: 892 },
+        { src: "/shots/inkshelfs/phone-reader.webp", caption: "Android reader", width: 412, height: 892 },
+      ],
+      shotsHost: "inkshelfs.vercel.app",
+      shotsNote: "Screens from the Windows and Android apps, as shown on the download page (Dec 2026).",
+      killerMove: {
+        name: "Ten Thousand Scrolls",
+        withName: "Gold-Sniffing Gu",
+        withGlyph: "偷",
+        withColor: "var(--color-r3)",
+        effect: "The same Theft-path craft: site-specific extractors first, a generic fallback when a site is unknown.",
+      },
       next: "blood-seal",
     },
   },
@@ -197,7 +291,7 @@ export const GU: Gu[] = [
       "Send a document, get back a sealed copy and a record of who signed and when. India-first: rupee pricing, English & Hindi signing.",
     diet: "documents, signer identities, email links",
     dossier: {
-      index: "Dossier 03 / 03",
+      index: "Dossier 04 / 04",
       statusLabel: "In refinement · pre-launch",
       problem: "Most agreements in India are still print, sign, scan, email — with no proof of who signed what, or when.",
       abilityLong:
@@ -310,18 +404,6 @@ export const GU: Gu[] = [
     ability:
       "Backend, dashboard and PWA for BLE-assisted emergency-vehicle priority where the network drops out. Its idea lives on in Myriad Voices’ offline mesh.",
     diet: "Bluetooth LE beacons",
-  },
-  {
-    slug: "bookworm",
-    name: "Bookworm Gu",
-    plain: "Web-novel scraper",
-    rank: 1,
-    path: "theft",
-    status: "dormant",
-    glyph: "偷",
-    emblem: { src: "/gu/bookworm.webp", alt: "Green-copper worm in spectacles burrowing out of a stack of books", width: 456, height: 520 },
-    ability: "Scrapes, retries and cleans whole novels into a reading archive. Repo name: scrapingNovelsCauseUnemployed.",
-    diet: "chapter pages, patience",
   },
   {
     slug: "elimination",

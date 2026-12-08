@@ -50,7 +50,7 @@ export function MajorGu() {
   const [vital, ...rest] = MAJOR_GU;
   return (
     <section aria-labelledby="major-title" id="major" className="scroll-mt-8">
-      <SectionHeader numeral="一" title="Major Gu" id="major-title" kicker="Three projects · open the dossier" />
+      <SectionHeader numeral="一" title="Major Gu" id="major-title" kicker="Four projects · open the dossier" />
 
       <Link
         href={`/gu/${vital.slug}`}
@@ -88,7 +88,7 @@ export function MajorGu() {
         </span>
       </Link>
 
-      <div data-stagger className="mt-4 grid gap-4 md:grid-cols-2">
+      <div data-stagger className="mt-4 grid gap-4 md:grid-cols-2 lg:grid-cols-3">
         {rest.map((g) => {
           const e = ESSENCE[g.rank];
           return (
@@ -124,7 +124,7 @@ export function MajorGu() {
               <span className="font-display text-[40px] font-bold leading-none">{g.name}</span>
               <span className="text-base">{g.plain}</span>
               <span className="text-[15px] leading-relaxed text-mist">{g.ability}</span>
-              <div className="mt-auto flex justify-between border-t border-line pt-3 text-[13px]">
+              <div className="mt-auto flex flex-wrap justify-between gap-x-4 gap-y-1 border-t border-line pt-3 text-[13px]">
                 <StatusTag status={g.status} />
                 <span className={`text-mist ${monoCls}`}>
                   {PATHS[g.path].name} path · {PATHS[g.path].domain}

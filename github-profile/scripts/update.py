@@ -47,7 +47,7 @@ FACTS = [
     None,
     "Contact",
     ("Email", "sulaimanclass12b@gmail.com"),
-    ("LinkedIn", "in/suleman-khan-b4ab2b275"),
+    ("LinkedIn", "in/sulaiman-khan-b4ab2b275"),
     ("Portfolio", "www.sulaimankhan.site"),
 ]
 

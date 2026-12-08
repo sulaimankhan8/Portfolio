@@ -16,7 +16,7 @@ export const SITE = {
   country: "India",
   email: "sulaimanclass12b@gmail.com",
   github: "https://github.com/sulaimankhan8",
-  linkedin: "https://www.linkedin.com/in/suleman-khan-b4ab2b275",
+  linkedin: "https://www.linkedin.com/in/sulaiman-khan-b4ab2b275",
   /** 2-page résumé at public/resume_sulaiman.pdf; 4-page CV at public/cv_sulaiman.pdf */
   resume: "/resume_sulaiman.pdf",
   cv: "/cv_sulaiman.pdf",
@@ -62,9 +62,10 @@ export const SITE = {
 
 /** Last significant content update per page (used by the sitemap and structured data). */
 export const UPDATED: Record<string, string> = {
-  root: "2026-11-16",
+  root: "2026-12-08",
   "myriad-voices": "2026-11-15",
   "numeral-insight": "2026-11-15",
+  bookworm: "2026-12-08",
   "blood-seal": "2026-10-26",
 };
 
