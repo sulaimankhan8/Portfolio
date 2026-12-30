@@ -77,7 +77,7 @@ Every character on the site is decorative and sits next to an English label (scr
 | --------- | ------ | ------------------- | ------------------------------ | -------------------------------------------------------------------------- |
 | 力        | lì     | strength, force     | Strength → distributed systems | Myriad Voices Gu (Discord platform)                                        |
 | 信        | xìn    | message, trust      | Information → EdTech / web     | Numeral Insight Gu (Netz)                                                  |
-| 律        | lǜ     | law, rule           | Rule → security & legal-tech   | Blood Seal Gu (Signaturly / PactDoc)                                       |
+| 律        | lǜ     | law, rule           | Rule → security & legal-tech   | Blood Seal Gu (ClinchSign, ex-PactDoc)                                     |
 | 智        | zhì    | wisdom              | Wisdom → AI / ML               | Heaven's Eye Gu (traffic), Truth-Seeking Gu (RAG)                          |
 | 偷        | tōu    | steal               | Theft → scraping               | Gold-Sniffing Gu (jewellery scraper), Bookworm Gu (novel scraper)          |
 | 宇        | yǔ     | space, the universe | Space → networks               | Silent Link Gu (BLE mesh); also the DevOps group in the arsenal            |
@@ -275,17 +275,17 @@ The site's English vocabulary is borrowed from _Reverend Insanity_. Every lore t
 
 ### The Gu (projects)
 
-| Gu name            | Why the name                    | Real project                                  | Rank · path · status         |
-| ------------------ | ------------------------------- | --------------------------------------------- | ---------------------------- |
-| Myriad Voices Gu   | Thousands of voices at once     | Discord-style platform: chat, voice and video | 6 (vital) · Strength · Alive |
-| Numeral Insight Gu | Sees through numbers            | Netz, interactive maths learning              | 4 · Information · Alive      |
-| Blood Seal Gu      | A contract sealed in blood      | Signaturly → PactDoc, e-signatures            | 3 · Rule · In refinement     |
-| Heaven's Eye Gu    | An eye watching from above      | Smart traffic intelligence                    | 3 · Wisdom · Dormant         |
-| Gold-Sniffing Gu   | Sniffs out gold                 | Jewellery price scraper                       | 3 · Theft · Alive            |
-| Truth-Seeking Gu   | Finds the truth between sources | RAG conflict-resolution assistant             | 2 · Wisdom · In refinement   |
-| Silent Link Gu     | Connects without a network      | BLE emergency-vehicle mesh                    | 2 · Space · Dormant          |
-| Bookworm Gu        | Eats books                      | Web-novel scraper                             | 1 · Theft · Dormant          |
-| Elimination Gu     | Gaussian elimination            | Gaussian solver browser extension             | 1 · Refinement · Dormant     |
+| Gu name            | Why the name                    | Real project                                    | Rank · path · status         |
+| ------------------ | ------------------------------- | ----------------------------------------------- | ---------------------------- |
+| Myriad Voices Gu   | Thousands of voices at once     | Discord-style platform: chat, voice and video   | 6 (vital) · Strength · Alive |
+| Numeral Insight Gu | Sees through numbers            | Netz, interactive maths learning                | 4 · Information · Alive      |
+| Blood Seal Gu      | A contract sealed in blood      | Signaturly → PactDoc → ClinchSign, e-signatures | 3 · Rule · In refinement     |
+| Heaven's Eye Gu    | An eye watching from above      | Smart traffic intelligence                      | 3 · Wisdom · Dormant         |
+| Gold-Sniffing Gu   | Sniffs out gold                 | Jewellery price scraper                         | 3 · Theft · Alive            |
+| Truth-Seeking Gu   | Finds the truth between sources | RAG conflict-resolution assistant               | 2 · Wisdom · In refinement   |
+| Silent Link Gu     | Connects without a network      | BLE emergency-vehicle mesh                      | 2 · Space · Dormant          |
+| Bookworm Gu        | Eats books                      | Web-novel scraper                               | 1 · Theft · Dormant          |
+| Elimination Gu     | Gaussian elimination            | Gaussian solver browser extension               | 1 · Refinement · Dormant     |
 
 ### Killer moves
 

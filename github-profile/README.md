@@ -70,9 +70,9 @@ Off the clock I build things to find out how big systems work, like a Discord-st
     </td>
   </tr>
   <tr>
-    <td width="180" align="center"><img src="assets/gu/seal.webp" width="160" alt="PactDoc emblem: a silver seal stamp beside a red imprint"></td>
+    <td width="180" align="center"><img src="assets/gu/seal.webp" width="160" alt="ClinchSign emblem: a silver seal stamp beside a red imprint"></td>
     <td>
-      <b><a href="https://github.com/sulaimankhan8/Signaturly">PactDoc</a></b> (formerly Signaturly) — e-signature and document workflow, built India-first<br>
+      <b><a href="https://github.com/sulaimankhan8/Signaturly">ClinchSign</a></b> (formerly PactDoc) — e-signature and document workflow, built India-first<br>
       <sub>IN DEVELOPMENT · PRE-LAUNCH</sub><br><br>
       • Sealed PDFs and a chained audit log of who signed what, and when<br>
       • Team workspaces with roles, public API with keys and webhooks, Razorpay billing, signing in English and Hindi<br>
@@ -159,7 +159,7 @@ Off the clock I build things to find out how big systems work, like a Discord-st
 
 - Adding forward secrecy (Noise XX handshake) to Myriad Voices' direct messages
 - Switching on Google sign-in and Pro plans for Netz
-- Taking PactDoc through its last production checks before launch
+- Taking ClinchSign through its last production checks before launch
 
 ## Achievements
 

@@ -24,7 +24,7 @@ TOKEN = os.environ.get("GITHUB_TOKEN", "")
 PROJECTS = {
     "demo-discord": "Myriad Voices",
     "Netz": "Netz",
-    "Signaturly": "PactDoc",
+    "Signaturly": "ClinchSign",
     "Portfolio": "Portfolio",
     "smart_traffic": "Smart Traffic",
 }

@@ -16,6 +16,20 @@ export interface Shot {
   height: number;
 }
 
+/** Silent, captioned walkthrough: a new user's first few minutes in the app */
+export interface Walkthrough {
+  /** path without extension; .mp4, .webp (poster) and .vtt (captions) sit side by side */
+  src: string;
+  title: string;
+  width: number;
+  height: number;
+  /** length in seconds */
+  seconds: number;
+  /** what happens, and the second it starts at */
+  steps: { at: number; text: string }[];
+  note: string;
+}
+
 export interface Gu {
   slug: string;
   name: string;
@@ -47,6 +61,7 @@ export interface Gu {
     shots: Shot[];
     shotsHost: string;
     shotsNote: string;
+    walkthrough?: Walkthrough;
     killerMove: { name: string; withName: string; withGlyph: string; withColor: string; effect: string };
     next: string;
   };

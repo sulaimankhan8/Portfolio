@@ -111,8 +111,8 @@ PROJECTS = [
         ],
     },
     {
-        "title": "PactDoc — E-Signature & Document Workflow Platform",
-        "url": ("signaturly.vercel.app", "https://signaturly.vercel.app/"),
+        "title": "ClinchSign — E-Signature & Document Workflow Platform",
+        "url": ("github.com/sulaimankhan8/Signaturly", "https://github.com/sulaimankhan8/Signaturly"),
         "meta": "Node.js, Express, MongoDB, React, Razorpay, Docker",
         "bullets": [
             "Built an India-first digital-signature platform: sealed PDFs with a chained audit log, English and Hindi "

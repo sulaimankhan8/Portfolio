@@ -8,3 +8,6 @@ playwright-report
 test-results
 .lighthouseci
 .github
+github-profile
+job-hunt
+next-env.d.ts

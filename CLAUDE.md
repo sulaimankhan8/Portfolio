@@ -27,8 +27,10 @@ Personal portfolio for Sulaiman Khan (backend engineer), themed on the web novel
 - `components/home/` — home sections; `components/dossier/Gallery.tsx`; `components/Reveal.tsx`, `components/StickyNav.tsx`
 - `app/opengraph-image.tsx`, `app/gu/[slug]/opengraph-image.tsx` + `lib/og.tsx` — share images (satori can't read WebP: PNG/JPEG sources live in `assets/og/`)
 - `public/hero` (hero + rain tiles), `public/gu` (3D renders), `public/shots` (app screenshots)
+- `components/dossier/WalkthroughVideo.tsx` — silent captioned walkthrough on a dossier (`dossier.walkthrough` in `content/gu.ts`). Files in `public/video/<name>.{mp4,webp,vtt}`; the mp4 is only requested when a visitor presses play or picks a step
+- `tools/record/` — Playwright scripts that record those videos from local copies of the apps with made-up data (each script's header says how to start its app). After a new take, copy the printed `seconds` and `steps` into `content/gu.ts`; check it with `python tools/record/sheet.py <name> <out.png>`
 - `tests/` — `smoke.spec.ts`, `a11y.spec.ts`
-- `tools/render-3d/` — the three.js scene that produced the hero and Gu renders (see its README)
+- `tools/render-3d/` — three.js scenes: `gu/*.js` + `render-gu.js` + `finish.py` make the nine Gu; the older `render.js` makes the hero and rank crystals (see its README)
 
 ## Themes — "cultivation paths"
 

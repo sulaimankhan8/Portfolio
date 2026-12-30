@@ -45,19 +45,26 @@ export function LesserGu({ gu }: { gu: Gu[] }) {
               className="gu-card flex flex-col gap-3 border border-line bg-void p-7"
               style={{ "--glow": e.color } as CSSProperties}
             >
+              {(g.emblem || e.crystal) && (
+                <div
+                  className="flex h-[200px] items-center justify-center"
+                  style={{
+                    background: `radial-gradient(ellipse at 50% 55%, color-mix(in srgb, ${e.color} 14%, transparent), transparent 65%)`,
+                  }}
+                >
+                  <Image
+                    src={g.emblem?.src ?? e.crystal!}
+                    alt=""
+                    aria-hidden
+                    width={g.emblem?.width ?? 460}
+                    height={g.emblem?.height ?? 520}
+                    sizes="260px"
+                    className="max-h-[195px] w-auto object-contain drop-shadow-[0_16px_24px_rgba(0,0,0,0.6)]"
+                  />
+                </div>
+              )}
               <div className="flex items-center justify-between">
                 <div className="flex items-center gap-1">
-                  {(g.emblem || e.crystal) && (
-                    <Image
-                      src={g.emblem?.src ?? e.crystal!}
-                      alt=""
-                      aria-hidden
-                      width={g.emblem?.width ?? 460}
-                      height={g.emblem?.height ?? 520}
-                      sizes="72px"
-                      className="-my-2 -ml-2.5 h-[72px] w-[68px] object-contain"
-                    />
-                  )}
                   <Glyph className="text-[40px]" color={e.color}>
                     {g.glyph}
                   </Glyph>

@@ -1,5 +1,5 @@
 import { expect, test } from "@playwright/test";
-import { getGu } from "../content/gu";
+import { GU, getGu } from "../content/gu";
 
 test.describe("home", () => {
   test("renders the hero, every section and no horizontal scroll", async ({ page }) => {
@@ -148,4 +148,32 @@ test("music starts on the first interaction, follows the path, and stays off onc
   await page.locator("h1").click();
   await page.waitForTimeout(500);
   expect(audio).toEqual([]);
+});
+
+test.describe("walkthrough videos", () => {
+  for (const { slug, dossier } of GU.filter((g) => g.dossier?.walkthrough)) {
+    test(`${slug}: loads nothing until asked, then plays and jumps to a step`, async ({ page }) => {
+      const { src, steps, seconds } = dossier!.walkthrough!;
+      const asked: string[] = [];
+      page.on("request", (r) => {
+        if (r.url().includes(`${src}.mp4`)) asked.push(r.url());
+      });
+      await page.goto(`/gu/${slug}`);
+      const section = page.getByRole("region", { name: "Walkthrough video" });
+      await section.scrollIntoViewIfNeeded();
+      await page.waitForLoadState("networkidle");
+      expect(asked).toEqual([]);
+
+      await section.getByRole("button", { name: /Watch the walkthrough/ }).click();
+      const video = section.locator("video");
+      await expect.poll(() => video.evaluate((v: HTMLVideoElement) => v.currentTime)).toBeGreaterThan(0);
+      // the file, the length on the page and the captions belong together
+      expect(Math.abs((await video.evaluate((v: HTMLVideoElement) => v.duration)) - seconds)).toBeLessThan(1);
+      await expect.poll(() => video.evaluate((v: HTMLVideoElement) => v.textTracks[0]?.cues?.length)).toBe(steps.length);
+
+      const last = section.getByRole("list", { name: "Walkthrough steps" }).getByRole("button").last();
+      await last.click();
+      await expect(last).toHaveAttribute("aria-current", "step");
+    });
+  }
 });

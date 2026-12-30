@@ -3,6 +3,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { Gallery } from "@/components/dossier/Gallery";
+import { WalkthroughVideo } from "@/components/dossier/WalkthroughVideo";
 import { Footer } from "@/components/Footer";
 import { Reveal } from "@/components/Reveal";
 import { Glyph, RankBadge, StatStrip, monoCls } from "@/components/ui";
@@ -174,6 +175,12 @@ export default async function DossierPage({ params }: Props) {
         <Reveal>
           <StatStrip items={d.stats} accent={essence} />
         </Reveal>
+
+        {d.walkthrough && (
+          <Reveal>
+            <WalkthroughVideo video={d.walkthrough} host={d.shotsHost} accent={essence} />
+          </Reveal>
+        )}
 
         <Reveal>
           <Gallery shots={d.shots} host={d.shotsHost} note={d.shotsNote} accent={essence} />

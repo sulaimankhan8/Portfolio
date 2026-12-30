@@ -1,0 +1,13 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<style>html,body{margin:0;background:transparent;overflow:hidden}canvas{display:block}</style>
+<script type="importmap">{"imports":{"three":"/node_modules/three/build/three.module.js","three/addons/":"/node_modules/three/examples/jsm/"}}</script>
+</head><body><script type="module">
+import { createStage } from './lib/stage.js';
+const q = new URLSearchParams(location.search);
+const stage = createStage({ size: +q.get('size') || 1200 });
+const { default: build } = await import(`./gu/${q.get('scene')}.js`);
+await build(stage);
+window.__png = stage.shoot();
+window.__done = true;
+</script></body></html>
